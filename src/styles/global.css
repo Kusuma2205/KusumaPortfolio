@@ -1,0 +1,17 @@
+body {
+  background: linear-gradient(to bottom right, #0f172a, #1e293b);
+  font-family: 'Poppins', sans-serif;
+  scroll-behavior: smooth;
+}
+
+section {
+  transition: all 0.3s ease-in-out;
+}
+
+a {
+  transition: transform 0.2s ease;
+}
+
+a:hover {
+  transform: scale(1.05);
+}
